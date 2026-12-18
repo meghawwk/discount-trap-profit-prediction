@@ -141,7 +141,7 @@ discount-trap-profit-prediction/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/discount-trap-profit-prediction.git
+git clone https://github.com/meghawwk/discount-trap-profit-prediction.git
 ```
 
 ### 2. Navigate to the project directory
@@ -196,5 +196,14 @@ Interested in Data Science, Machine Learning, and Data Analytics.
 ## Acknowledgements
 
 - Original creators of the Sample Superstore dataset.
+
+**Dataset:** Sample Superstore  
+**Original Source:** Tableau Public Sample Data
+
+The dataset contains 9,994 retail transaction records and 21 columns covering customer information, product details, sales, discounts, and profit.
+
+**Source:** https://public.tableau.com/app/learn/sample-data
+**Alternate download source:** https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
+The dataset is provided for educational and analytical purposes.
 - Scikit-learn, Pandas, NumPy, Matplotlib, and Streamlit communities.
 
