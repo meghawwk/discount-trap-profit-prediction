@@ -9,7 +9,7 @@ classification_model = joblib.load(
 )
 
 regression_model = joblib.load(
-    "models/random_forest_regression_compressed.pkl"
+    "models/random_forest_regression.pkl"
 )
 
 # Page configuration
