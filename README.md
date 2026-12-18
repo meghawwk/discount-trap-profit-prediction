@@ -2,6 +2,8 @@
 
 A Machine Learning project that predicts potential profit losses and estimates profit or loss amounts for retail orders using historical sales data.
 
+🚀 Live Demo: [Try The Discount Trap](https://discount-trap-profit-prediction-b6v4rwbogpfukdaxm72h4p.streamlit.app/)
+
 ## Project Overview
 
 In retail, increasing sales does not always mean increasing profits. High discounts, product categories, and other order-related factors can affect profitability.
